@@ -1,42 +1,56 @@
-// The following methods use Promises
+// An example using the setTaskDueDate operation
 const setTaskDueDate = async (colonyClient, taskId, dueDate) => {
 
-  // start set task due date operation
-  const setTaskDueDateOperation = await colonyClient.setTaskDueDate.startOperation({
+  // Start the operation to set the dueDate for the given task
+  const operation = await colonyClient.setTaskDueDate.startOperation({
     taskId,
     dueDate,
-  })
+  });
 
-  // check if required signees includes current user address
-  if (setTaskDueDateOperation.requiredSignees.includes(colonyClient.adapter.wallet.address)) {
+  // Check if the required signees for the operation includes the current user
+  if (operation.requiredSignees.includes(colonyClient.adapter.wallet.address)) {
 
-    // sign task due date operation
-    await setTaskDueDateOperation.sign()
+    // Sign the operation
+    await operation.sign();
+
+    // Successfully signed operation
+    console.log('Successfully Signed Operation');
 
   }
 
-  // check for missing signees
-  if (setTaskDueDateOperation.missingSignees.length === 0) {
+  // Check for missing signees
+  if (operation.missingSignees.length === 0) {
 
-    // send task due date operation
-    await setTaskDueDateOperation.send()
+    // Send the operation
+    await operation.send();
+
+    // Successfully completed operation
+    console.log('Successfully Completed Operation');
+
 
   } else {
 
-    // serialize operation into JSON format
-    const setTaskDueDateOperationJSON = setTaskDueDateOperation.toJSON()
+    // Serialize the operation into JSON format
+    const operationJSON = operation.toJSON();
 
-    // save operation to local storage
-    STORED_OPERATIONS.setTaskDueDateOperationJSON = setTaskDueDateOperationJSON;
+    // Store the operation to access it again from another account
+    STORED_OPERATIONS.setTaskDueDateOperationJSON = operationJSON;
+
+    // Successfully Stored Operation
+    console.log('Successfully Stored Operation');
 
   }
 
   // Get the updated task
   const updatedTask = await colonyClient.getTask.call({ taskId });
 
-  // Return updated task
+  // Check out the logs to see the updated task
+  console.log('Updated Task:', updatedTask);
+
+  // Return the updated task
   return updatedTask;
 
 }
 
+// Export setTaskDueDate example
 module.exports = setTaskDueDate;
