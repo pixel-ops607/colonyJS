@@ -1,5 +1,5 @@
 {
-  "name": "@colony/colony-starter/basic-starter",
+  "name": "@colony/colony-starter-basic-starter",
   "version": "1.0.0",
   "description": "A simple starter project for building with Colony",
   "license": "MIT",
@@ -10,6 +10,10 @@
     "start-trufflepig": "cd src/lib/colonyNetwork && trufflepig --ganacheKeyFile ganache-accounts.json",
     "start": "node src/index",
     "test": "jest"
+  },
+  "jest": {
+    "rootDir": "src",
+    "testURL": "http://localhost"
   },
   "dependencies": {
     "@colony/colony-js-adapter-ethers": "^1.5.0",
