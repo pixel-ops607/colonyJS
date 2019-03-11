@@ -31,13 +31,13 @@ yarn global add @colony/colony-starter
 Install the `colony-starter-react` package.
 
 ```
-colony-starter colony-starter-react
+colony build react
 ```
 
 Alternatively, you can use [npx](https://www.npmjs.com/package/npx) and kickstart the `colony-starter-react` package in one line without having to globally add the [colony-starter](/colonystarter/packages-colony-starter/) package:
 
 ```
-npx -p @colony/colony-starter colony-starter colony-starter-react
+npx -p @colony/colony-starter colony build react
 ```
 
 ## Run Examples
@@ -84,7 +84,7 @@ yarn start
 
 ### Open Your Browser
 
-Open your browser and checkout the example react app::
+Open your browser and check out the example react app::
 
 [localhost:8080](http://localhost:8080)
 
