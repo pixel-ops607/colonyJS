@@ -1,28 +1,24 @@
 ---
 title: colony-starter-angular
 section: Starters
-order: 2
+order: 3
 ---
 
-## About
-
-The `colony-starter-angular` package is a starter project that demonstrates how to use [colonyJS](https://github.com/JoinColony/colonyJS) (a JavaScript client for [colonyNetwork](https://github.com/JoinColony/colonyNetwork)) with `angular`. This project is set up to start a local test network using [Ganache](https://github.com/trufflesuite/ganache-cli) and then deploy the [colonyNetwork](https://github.com/JoinColony/colonyNetwork) contracts to the local test network using [Truffle](https://github.com/trufflesuite/truffle). This project also uses [TrufflePig](https://github.com/JoinColony/trufflepig) to find and read the deployed contracts during local development.
-
-This project includes example scripts also found in the colonyJS [Local Setup](/colonyjs/intro-local-setup) documentation. In order to help you hit the ground running with your new project, this starter project includes all of the examples that can be called through interactions with a simple user interface.
+The `colony-starter-angular` package is a boilerplate using [colonyJS](https://github.com/JoinColony/colonyJS) and Angular. This package is set up for local development using [Ganache](https://github.com/trufflesuite/ganache-cli), [colonyNetwork](https://github.com/JoinColony/colonyNetwork), and [TrufflePig](https://github.com/JoinColony/trufflepig).
 
 ## Prerequisites
 
-- Yarn 1.12.3
+- Yarn >=1.12.0
 - Docker
-- Node 10.12.0
+- Node >=10.12.0
 
 _You may find it helpful to use Node Version Manager (`nvm`) to manage Node versions._
 
-_If you are using Linux, check out the [Linux Setup](/colonystarter/docs-linux-setup/) page to ensure Yarn and Docker are set up accordingly._
+_If you are using Linux, check out [Linux Setup](/docs-linux-setup/) to ensure Yarn and Docker are set up accordingly._
 
 ## Installation
 
-Globally install the `colony-cli` package.
+Globally install the [colony-cli](/cli-colony-cli) package.
 
 ```
 yarn global add @colony/colony-cli
@@ -34,7 +30,7 @@ Install the `colony-starter-angular` package.
 colony build colony-starter-angular
 ```
 
-Alternatively, you can use [npx](https://www.npmjs.com/package/npx) and kickstart the `colony-starter-angular` package in one line without having to globally add the [colony-cli](/colonystarter/packages-colony-cli/) package:
+Alternatively, you can use [npx](https://www.npmjs.com/package/npx) and kickstart the `colony-starter-angular` package in one line without having to globally add the [colony-cli](/cli-colony-cli) package:
 
 ```
 npx -p @colony/colony-cli colony build colony-starter-angular
