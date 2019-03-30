@@ -4,13 +4,13 @@ section: CLI
 order: 1
 ---
 
-The `colony-cli` package is a command line interface used to build colonyStarter packages.
+The `colony-cli` package is a command line interface used to build [colonyStarter](https://github.com/JoinColony/colonyStarter) packages. `colony-cli` currently has one action (`build`), which can be used to unpack any of the starters and examples in the [colonyStarter](https://github.com/JoinColony/colonyStarter) repository. We have plans for this package... stay tuned.
 
 ## Prerequisites
 
-- Yarn >=1.12.0
-- Docker
 - Node >=10.12.0
+- Yarn >=1.12.0
+- Docker >=18.09.0
 
 _You may find it helpful to use Node Version Manager (`nvm`) to manage Node versions._
 
