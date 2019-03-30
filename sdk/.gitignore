@@ -1,5 +1,3 @@
 node_modules
 
 build
-
-packages/colony-starter-react/src/client/__snapshots__
