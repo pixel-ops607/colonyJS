@@ -2,6 +2,8 @@
 
 _A boilerplate to get started with [colonyJS](https://github.com/JoinColony/colonyJS) using Angular!_
 
+This package was bootstrapped with [Angular CLI](https://github.com/angular/angular-cli) version 7.3.7.
+
 ## Prerequisites
 
 - Node `>=10.12.0`
@@ -24,7 +26,7 @@ yarn global add @colony/colony-cli
 
 ### Step 2
 
-Move to your working directory and unpack the [colony-starter](/packages/colony-starter) package:
+Move to your working directory and unpack the [colony-starter-angular](/packages/colony-starter-angular) package:
 
 ```
 colony build colony-starter-angular
