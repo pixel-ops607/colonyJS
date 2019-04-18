@@ -1,6 +1,6 @@
 # colony-starter-contract
 
-_A boilerplate to start building an extension contract alongside [colonyNetwork](https://github.com/JoinColony/colonyNetwork)!_
+_A boilerplate to start building extension contracts alongside [colonyNetwork](https://github.com/JoinColony/colonyNetwork)!_
 
 ## Prerequisites
 
