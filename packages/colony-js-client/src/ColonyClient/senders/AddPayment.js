@@ -9,7 +9,7 @@ import DomainAuth from './DomainAuth';
 // extend the `send` method to perform this async validation.
 export default class AddPayment extends DomainAuth<*, *, *> {
   async send(inputValues: *, options: *) {
-    // Validate that the domain exists before attempting to create a task
+    // Validate that the domain exists before attempting to create a payment
     if (Object.hasOwnProperty.call(inputValues, 'domainId')) {
       const { count } = await this.client.getDomainCount.call();
       if (count < inputValues.domainId)
