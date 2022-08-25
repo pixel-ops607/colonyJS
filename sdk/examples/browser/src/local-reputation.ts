@@ -138,7 +138,7 @@ buttonFund.addEventListener('click', async () => {
     panik(e as Error);
     speak('');
   } finally {
-    inputAddress.value = '';
+    inputFunding.value = '';
   }
   return null;
 });
