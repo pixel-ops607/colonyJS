@@ -1052,7 +1052,7 @@
                 "notice": "Deobligate the user some amount of tokens, releasing the stake. Can only be called by a colony or colonyNetwork."
             },
             "deposit(address,uint256)": {
-                "notice": "DEPRECATED Deposit `_amount` of deposited tokens. Can only be called if user tokens are not locked. Before calling this function user has to allow that their tokens can be transferred by token locking contract."
+                "notice": "@deprecatedDeposit `_amount` of deposited tokens. Can only be called if user tokens are not locked. Before calling this function user has to allow that their tokens can be transferred by token locking contract."
             },
             "deposit(address,uint256,bool)": {
                 "notice": "Deposit `_amount` of colony tokens. Before calling this function user has to allow that their tokens can be transferred by token locking contract."
@@ -1109,10 +1109,10 @@
                 "notice": "Increments the lock counter to `_lockId` for the `_user` if user's lock count is less than `_lockId` by 1. Can only be called by a colony."
             },
             "withdraw(address,uint256)": {
-                "notice": "DEPRECATED Withdraw `_amount` of deposited tokens. Can only be called if user tokens are not locked."
+                "notice": "@deprecatedWithdraw `_amount` of deposited tokens. Can only be called if user tokens are not locked."
             },
             "withdraw(address,uint256,bool)": {
-                "notice": "Withdraw `_amount` of deposited tokens. Can only be called if user tokens are not locked."
+                "notice": "Withdraw `_amount` of deposited tokens. Set `_force` to `true` to forcibly unlock the token before the withdrawal."
             }
         },
         "version": 1

@@ -780,7 +780,7 @@
             "outputs": [
                 {
                     "internalType": "bool",
-                    "name": "",
+                    "name": "_allowed",
                     "type": "bool"
                 }
             ],
@@ -826,7 +826,7 @@
             "outputs": [
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_fraction",
                     "type": "uint256"
                 }
             ],
@@ -839,7 +839,7 @@
             "outputs": [
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_fraction",
                     "type": "uint256"
                 }
             ],
@@ -852,7 +852,7 @@
             "outputs": [
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_fraction",
                     "type": "uint256"
                 }
             ],
@@ -865,7 +865,7 @@
             "outputs": [
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_fraction",
                     "type": "uint256"
                 }
             ],
@@ -878,7 +878,7 @@
             "outputs": [
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_period",
                     "type": "uint256"
                 }
             ],
@@ -891,7 +891,7 @@
             "outputs": [
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_period",
                     "type": "uint256"
                 }
             ],
@@ -904,7 +904,7 @@
             "outputs": [
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_period",
                     "type": "uint256"
                 }
             ],
@@ -917,7 +917,7 @@
             "outputs": [
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_period",
                     "type": "uint256"
                 }
             ],
@@ -930,7 +930,7 @@
             "outputs": [
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_count",
                     "type": "uint256"
                 }
             ],
@@ -1021,7 +1021,7 @@
                         }
                     ],
                     "internalType": "struct VotingReputationDataTypes.Motion",
-                    "name": "motion",
+                    "name": "_motion",
                     "type": "tuple"
                 }
             ],
@@ -1050,7 +1050,7 @@
             "outputs": [
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_stake",
                     "type": "uint256"
                 }
             ],
@@ -1069,7 +1069,7 @@
             "outputs": [
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_count",
                     "type": "uint256"
                 }
             ],
@@ -1088,7 +1088,7 @@
             "outputs": [
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_vote",
                     "type": "uint256"
                 }
             ],
@@ -1107,7 +1107,7 @@
             "outputs": [
                 {
                     "internalType": "enum VotingReputationDataTypes.MotionState",
-                    "name": "",
+                    "name": "_motionState",
                     "type": "uint8"
                 }
             ],
@@ -1131,7 +1131,7 @@
             "outputs": [
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_reward",
                     "type": "uint256"
                 }
             ],
@@ -1160,12 +1160,12 @@
             "outputs": [
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_rewardMin",
                     "type": "uint256"
                 },
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_rewardMax",
                     "type": "uint256"
                 }
             ],
@@ -1194,12 +1194,12 @@
             "outputs": [
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_reward",
                     "type": "uint256"
                 },
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "_penalty",
                     "type": "uint256"
                 }
             ],
@@ -1210,12 +1210,12 @@
             "inputs": [
                 {
                     "internalType": "bytes",
-                    "name": "action",
+                    "name": "_action",
                     "type": "bytes"
                 },
                 {
                     "internalType": "uint256",
-                    "name": "value",
+                    "name": "_value",
                     "type": "uint256"
                 }
             ],
@@ -1223,7 +1223,7 @@
             "outputs": [
                 {
                     "internalType": "bytes",
-                    "name": "",
+                    "name": "_delayAction",
                     "type": "bytes"
                 }
             ],
@@ -1268,6 +1268,15 @@
     "devdoc": {
         "kind": "dev",
         "methods": {
+            "claimMisalignedReward(uint256,uint256,uint256,address,uint256)": {
+                "params": {
+                    "_childSkillIndex": "For the domain in which the motion is occurring",
+                    "_motionId": "The id of the motion",
+                    "_permissionDomainId": "The domain where the extension has the arbitration permission",
+                    "_staker": "The staker whose reward is being claimed",
+                    "_vote": "The side being supported (0 = NAY, 1 = YAY)"
+                }
+            },
             "claimReward(uint256,uint256,uint256,address,uint256)": {
                 "params": {
                     "_childSkillIndex": "For the domain in which the motion is occurring",
@@ -1275,6 +1284,16 @@
                     "_permissionDomainId": "The domain where the extension has the arbitration permission",
                     "_staker": "The staker whose reward is being claimed",
                     "_vote": "The side being supported (0 = NAY, 1 = YAY)"
+                }
+            },
+            "createClaimDelayAction(bytes,uint256)": {
+                "details": "Not expected to be used directly, could be made private in the future",
+                "params": {
+                    "_action": "The action being voted on",
+                    "_value": "The value to set the claim delay to"
+                },
+                "returns": {
+                    "_delayAction": "The delay action"
                 }
             },
             "createDomainMotion(uint256,uint256,bytes,bytes,bytes,uint256,bytes32[])": {
@@ -1334,11 +1353,19 @@
                 "details": "We are only expecting this to be called from finalize motion in the contracts. It is marked as external only so that the frontend can use it.",
                 "params": {
                     "_motionId": "The id of the motion"
+                },
+                "returns": {
+                    "_allowed": "If motion is allowed to finalize without successful action"
+                }
+            },
+            "finalizeMotion(uint256)": {
+                "params": {
+                    "_motionId": "The id of the motion to finalize"
                 }
             },
             "getEscalationPeriod()": {
                 "returns": {
-                    "_0": "The escalation period"
+                    "_period": "The escalation period"
                 }
             },
             "getExpenditureMotionCount(bytes32)": {
@@ -1346,7 +1373,7 @@
                     "_structHash": "The hash of the expenditureId or expenditureId*expenditureSlot"
                 },
                 "returns": {
-                    "_0": "The number of ongoing motions"
+                    "_count": "The number of ongoing motions"
                 }
             },
             "getExpenditurePastVote(bytes32)": {
@@ -1354,12 +1381,12 @@
                     "_actionHash": "The hash of the particular expenditure action"
                 },
                 "returns": {
-                    "_0": "The largest past vote on this variable"
+                    "_vote": "The largest past vote on this variable"
                 }
             },
             "getMaxVoteFraction()": {
                 "returns": {
-                    "_0": "The max vote fraction"
+                    "_fraction": "The max vote fraction"
                 }
             },
             "getMetatransactionNonce(address)": {
@@ -1372,22 +1399,25 @@
                     "_motionId": "The id of the motion"
                 },
                 "returns": {
-                    "motion": "The motion struct"
+                    "_motion": "The motion struct"
                 }
             },
             "getMotionCount()": {
                 "returns": {
-                    "_0": "The total motion count"
+                    "_count": "The total motion count"
                 }
             },
             "getMotionState(uint256)": {
+                "params": {
+                    "_motionId": "The id of the motion"
+                },
                 "returns": {
-                    "_0": "The current motion state"
+                    "_motionState": "The current motion state"
                 }
             },
             "getRevealPeriod()": {
                 "returns": {
-                    "_0": "The reveal period"
+                    "_period": "The reveal period"
                 }
             },
             "getStake(uint256,address,uint256)": {
@@ -1397,12 +1427,12 @@
                     "_vote": "The side being supported (0 = NAY, 1 = YAY)"
                 },
                 "returns": {
-                    "_0": "The user's stake"
+                    "_stake": "The user's stake"
                 }
             },
             "getStakePeriod()": {
                 "returns": {
-                    "_0": "The stake period"
+                    "_period": "The stake period"
                 }
             },
             "getStakerReward(uint256,address,uint256)": {
@@ -1412,22 +1442,23 @@
                     "_vote": "The vote (0 = NAY, 1 = YAY)"
                 },
                 "returns": {
-                    "_0": "The staker reward and the reputation penalty (if any)"
+                    "_penalty": "The reputation penalty (if any)",
+                    "_reward": "The staker reward (if any)"
                 }
             },
             "getSubmitPeriod()": {
                 "returns": {
-                    "_0": "The submit period"
+                    "_period": "The submit period"
                 }
             },
             "getTotalStakeFraction()": {
                 "returns": {
-                    "_0": "The total stake fraction"
+                    "_fraction": "The total stake fraction"
                 }
             },
             "getUserMinStakeFraction()": {
                 "returns": {
-                    "_0": "The user min stake fraction"
+                    "_fraction": "The user min stake fraction"
                 }
             },
             "getVoterReward(uint256,uint256)": {
@@ -1436,12 +1467,12 @@
                     "_voterRep": "The reputation the voter has in the domain"
                 },
                 "returns": {
-                    "_0": "The voter reward"
+                    "_reward": "The voter reward"
                 }
             },
             "getVoterRewardFraction()": {
                 "returns": {
-                    "_0": "The voter reward fraction"
+                    "_fraction": "The voter reward fraction"
                 }
             },
             "getVoterRewardRange(uint256,uint256,address)": {
@@ -1451,7 +1482,8 @@
                     "_voterRep": "The reputation the voter has in the domain"
                 },
                 "returns": {
-                    "_0": "The voter reward"
+                    "_rewardMax": "The voter reward range upper bound",
+                    "_rewardMin": "The voter reward range lower bound"
                 }
             },
             "initialise(uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256)": {
@@ -1506,8 +1538,14 @@
     "userdoc": {
         "kind": "user",
         "methods": {
+            "claimMisalignedReward(uint256,uint256,uint256,address,uint256)": {
+                "notice": "Claim the staker's reward from a motion that was created with v4 of the extension, and is now missing and cannot be interacted with via the normal claim function."
+            },
             "claimReward(uint256,uint256,uint256,address,uint256)": {
                 "notice": "Claim the staker's reward"
+            },
+            "createClaimDelayAction(bytes,uint256)": {
+                "notice": "Create the action that should be taken based on the passed action to appropriately set the claim window of an expenditure from starting."
             },
             "createDomainMotion(uint256,uint256,bytes,bytes,bytes,uint256,bytes32[])": {
                 "notice": "Create a motion in any domain (DEPRECATED)"
@@ -1523,6 +1561,12 @@
             },
             "executeMetaTransaction(address,bytes,bytes32,bytes32,uint8)": {
                 "notice": "Executes a metatransaction targeting this contract"
+            },
+            "failingExecutionAllowed(uint256)": {
+                "notice": "Return whether a motion, assuming it's in the finalizable state, is allowed to finalize without the call executing successfully."
+            },
+            "finalizeMotion(uint256)": {
+                "notice": "Finalized a motion, executing its action if appropriate"
             },
             "getEscalationPeriod()": {
                 "notice": "Get the escalation period"

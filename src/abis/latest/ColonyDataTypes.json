@@ -661,6 +661,49 @@
                 },
                 {
                     "indexed": true,
+                    "internalType": "uint256",
+                    "name": "storageSlot",
+                    "type": "uint256"
+                },
+                {
+                    "indexed": false,
+                    "internalType": "bool[]",
+                    "name": "mask",
+                    "type": "bool[]"
+                },
+                {
+                    "indexed": false,
+                    "internalType": "bytes32[]",
+                    "name": "keys",
+                    "type": "bytes32[]"
+                },
+                {
+                    "indexed": false,
+                    "internalType": "bytes32",
+                    "name": "value",
+                    "type": "bytes32"
+                }
+            ],
+            "name": "ExpenditureStateChanged",
+            "type": "event"
+        },
+        {
+            "anonymous": false,
+            "inputs": [
+                {
+                    "indexed": false,
+                    "internalType": "address",
+                    "name": "agent",
+                    "type": "address"
+                },
+                {
+                    "indexed": true,
+                    "internalType": "uint256",
+                    "name": "expenditureId",
+                    "type": "uint256"
+                },
+                {
+                    "indexed": true,
                     "internalType": "address",
                     "name": "owner",
                     "type": "address"
@@ -1442,6 +1485,16 @@
                     "slot": "Slot receiving the skill"
                 }
             },
+            "ExpenditureStateChanged(address,uint256,uint256,bool[],bytes32[],bytes32)": {
+                "params": {
+                    "agent": "The address that is responsible for triggering this event",
+                    "expenditureId": "Id of the expenditure",
+                    "keys": "Values used to construct final slot via mapping or array operations",
+                    "mask": "Mask indicating whether we are making mapping or array operations",
+                    "storageSlot": "Initial storage slot being set (expenditures or expenditureSlots)",
+                    "value": "Value being set in the slot"
+                }
+            },
             "ExpenditureTransferred(address,uint256,address)": {
                 "params": {
                     "agent": "The address that is responsible for triggering this event",
@@ -1704,6 +1757,9 @@
             },
             "ExpenditureSkillSet(address,uint256,uint256,uint256)": {
                 "notice": "Event logged when an expenditure's skill changes"
+            },
+            "ExpenditureStateChanged(address,uint256,uint256,bool[],bytes32[],bytes32)": {
+                "notice": "Event logged when an expenditure slot payout modifier changes"
             },
             "ExpenditureTransferred(address,uint256,address)": {
                 "notice": "Event logged when a new expenditure is transferred"

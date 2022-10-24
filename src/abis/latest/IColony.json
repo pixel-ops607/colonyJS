@@ -661,6 +661,49 @@
                 },
                 {
                     "indexed": true,
+                    "internalType": "uint256",
+                    "name": "storageSlot",
+                    "type": "uint256"
+                },
+                {
+                    "indexed": false,
+                    "internalType": "bool[]",
+                    "name": "mask",
+                    "type": "bool[]"
+                },
+                {
+                    "indexed": false,
+                    "internalType": "bytes32[]",
+                    "name": "keys",
+                    "type": "bytes32[]"
+                },
+                {
+                    "indexed": false,
+                    "internalType": "bytes32",
+                    "name": "value",
+                    "type": "bytes32"
+                }
+            ],
+            "name": "ExpenditureStateChanged",
+            "type": "event"
+        },
+        {
+            "anonymous": false,
+            "inputs": [
+                {
+                    "indexed": false,
+                    "internalType": "address",
+                    "name": "agent",
+                    "type": "address"
+                },
+                {
+                    "indexed": true,
+                    "internalType": "uint256",
+                    "name": "expenditureId",
+                    "type": "uint256"
+                },
+                {
+                    "indexed": true,
                     "internalType": "address",
                     "name": "owner",
                     "type": "address"
@@ -2245,7 +2288,7 @@
             "outputs": [
                 {
                     "internalType": "uint256",
-                    "name": "",
+                    "name": "timesLocked",
                     "type": "uint256"
                 }
             ],
@@ -2825,6 +2868,34 @@
                     "type": "uint256"
                 },
                 {
+                    "internalType": "uint256[]",
+                    "name": "_slots",
+                    "type": "uint256[]"
+                },
+                {
+                    "internalType": "address",
+                    "name": "_token",
+                    "type": "address"
+                },
+                {
+                    "internalType": "uint256[]",
+                    "name": "_amounts",
+                    "type": "uint256[]"
+                }
+            ],
+            "name": "setExpenditurePayouts",
+            "outputs": [],
+            "stateMutability": "nonpayable",
+            "type": "function"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "uint256",
+                    "name": "_id",
+                    "type": "uint256"
+                },
+                {
                     "internalType": "uint256",
                     "name": "_slot",
                     "type": "uint256"
@@ -2849,13 +2920,23 @@
             "inputs": [
                 {
                     "internalType": "uint256",
+                    "name": "_permissionDomainId",
+                    "type": "uint256"
+                },
+                {
+                    "internalType": "uint256",
+                    "name": "_childSkillIndex",
+                    "type": "uint256"
+                },
+                {
+                    "internalType": "uint256",
                     "name": "_id",
                     "type": "uint256"
                 },
                 {
-                    "internalType": "uint256[]",
-                    "name": "_slots",
-                    "type": "uint256[]"
+                    "internalType": "uint256",
+                    "name": "_slot",
+                    "type": "uint256"
                 },
                 {
                     "internalType": "address",
@@ -2863,12 +2944,12 @@
                     "type": "address"
                 },
                 {
-                    "internalType": "uint256[]",
-                    "name": "_amounts",
-                    "type": "uint256[]"
+                    "internalType": "uint256",
+                    "name": "_amount",
+                    "type": "uint256"
                 }
             ],
-            "name": "setExpenditurePayouts",
+            "name": "setExpenditurePayout",
             "outputs": [],
             "stateMutability": "nonpayable",
             "type": "function"
@@ -2984,6 +3065,74 @@
                 }
             ],
             "name": "setExpenditurePayoutModifiers",
+            "outputs": [],
+            "stateMutability": "nonpayable",
+            "type": "function"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "uint256",
+                    "name": "_id",
+                    "type": "uint256"
+                },
+                {
+                    "internalType": "uint256[]",
+                    "name": "_recipientSlots",
+                    "type": "uint256[]"
+                },
+                {
+                    "internalType": "address payable[]",
+                    "name": "_recipients",
+                    "type": "address[]"
+                },
+                {
+                    "internalType": "uint256[]",
+                    "name": "_skillIdSlots",
+                    "type": "uint256[]"
+                },
+                {
+                    "internalType": "uint256[]",
+                    "name": "_skillIds",
+                    "type": "uint256[]"
+                },
+                {
+                    "internalType": "uint256[]",
+                    "name": "_claimDelaySlots",
+                    "type": "uint256[]"
+                },
+                {
+                    "internalType": "uint256[]",
+                    "name": "_claimDelays",
+                    "type": "uint256[]"
+                },
+                {
+                    "internalType": "uint256[]",
+                    "name": "_payoutModifierSlots",
+                    "type": "uint256[]"
+                },
+                {
+                    "internalType": "int256[]",
+                    "name": "_payoutModifiers",
+                    "type": "int256[]"
+                },
+                {
+                    "internalType": "address[]",
+                    "name": "_payoutTokens",
+                    "type": "address[]"
+                },
+                {
+                    "internalType": "uint256[][]",
+                    "name": "_payoutSlots",
+                    "type": "uint256[][]"
+                },
+                {
+                    "internalType": "uint256[][]",
+                    "name": "_payoutValues",
+                    "type": "uint256[][]"
+                }
+            ],
+            "name": "setExpenditureValues",
             "outputs": [],
             "stateMutability": "nonpayable",
             "type": "function"
@@ -5340,11 +5489,17 @@
                 "params": {
                     "spender": "The account we have approved",
                     "token": "The address of the token which was approved"
+                },
+                "returns": {
+                    "amount": "The token approval amount"
                 }
             },
             "getTotalTokenApproval(address)": {
                 "params": {
                     "token": "The address of the token which was approved"
+                },
+                "returns": {
+                    "amount": "The total token approval amount"
                 }
             },
             "getUserRoles(address,uint256)": {
@@ -5399,6 +5554,11 @@
             "lockExpenditure(uint256)": {
                 "params": {
                     "_id": "Expenditure identifier"
+                }
+            },
+            "lockToken()": {
+                "returns": {
+                    "timesLocked": "The amount of times the token was locked"
                 }
             },
             "makeArbitraryTransaction(address,bytes)": {
@@ -5590,6 +5750,7 @@
                 }
             },
             "setExpenditureMetadata(uint256,string)": {
+                "details": "Can only be called while expenditure is in draft state.",
                 "params": {
                     "_id": "Id of the expenditure",
                     "_metadata": "IPFS hash of the metadata"
@@ -5604,10 +5765,21 @@
                 }
             },
             "setExpenditurePayout(uint256,uint256,address,uint256)": {
+                "details": "Can only be called while expenditure is in draft state.",
                 "params": {
                     "_amount": "Payout amount",
                     "_id": "Id of the expenditure",
                     "_slot": "Number of the slot",
+                    "_token": "Address of the token, `0x0` value indicates Ether"
+                }
+            },
+            "setExpenditurePayout(uint256,uint256,uint256,uint256,address,uint256)": {
+                "params": {
+                    "_amount": "Payout amount",
+                    "_childSkillIndex": "The index that the `_domainId` is relative to `_permissionDomainId`",
+                    "_id": "Id of the expenditure",
+                    "_permissionDomainId": "The domainId in which I have the permission to take this action",
+                    "_slot": "The slot to set the payout",
                     "_token": "Address of the token, `0x0` value indicates Ether"
                 }
             },
@@ -5619,6 +5791,7 @@
                 }
             },
             "setExpenditurePayouts(uint256,uint256[],address,uint256[])": {
+                "details": "Can only be called while expenditure is in draft state.",
                 "params": {
                     "_amounts": "Payout amounts",
                     "_id": "Id of the expenditure",
@@ -5627,6 +5800,7 @@
                 }
             },
             "setExpenditureRecipient(uint256,uint256,address)": {
+                "details": "Can only be called while expenditure is in draft state.",
                 "params": {
                     "_id": "Id of the expenditure",
                     "_recipient": "Address of the recipient",
@@ -5634,6 +5808,7 @@
                 }
             },
             "setExpenditureRecipients(uint256,uint256[],address[])": {
+                "details": "Can only be called while expenditure is in draft state.",
                 "params": {
                     "_id": "Id of the expenditure",
                     "_recipients": "Addresses of the recipients",
@@ -5663,6 +5838,22 @@
                     "_permissionDomainId": "The domainId in which I have the permission to take this action",
                     "_storageSlot": "Number of the top-level storage slot (25, 26, or 27)",
                     "_value": "Value to set at location"
+                }
+            },
+            "setExpenditureValues(uint256,uint256[],address[],uint256[],uint256[],uint256[],uint256[],uint256[],int256[],address[],uint256[][],uint256[][])": {
+                "params": {
+                    "_claimDelaySlots": "Array of slots to set claim delays",
+                    "_claimDelays": "Durations of time (in seconds) to delay",
+                    "_id": "Expenditure identifier",
+                    "_payoutModifierSlots": "Array of slots to set payout modifiers",
+                    "_payoutModifiers": "Values (between +/- WAD) to modify the payout & reputation bonus",
+                    "_payoutSlots": "2-dimensional array of slots to set payouts",
+                    "_payoutTokens": "Addresses of the tokens, `0x0` value indicates Ether",
+                    "_payoutValues": "2-dimensional array of the payout amounts",
+                    "_recipientSlots": "Array of slots to set recipients",
+                    "_recipients": "Addresses of the recipients",
+                    "_skillIdSlots": "Array of slots to set skills",
+                    "_skillIds": "Ids of the new skills to set"
                 }
             },
             "setFundingRole(uint256,uint256,address,uint256,bool)": {
@@ -5995,6 +6186,9 @@
             "ExpenditureSkillSet(address,uint256,uint256,uint256)": {
                 "notice": "Event logged when an expenditure's skill changes"
             },
+            "ExpenditureStateChanged(address,uint256,uint256,bool[],bytes32[],bytes32)": {
+                "notice": "Event logged when an expenditure slot payout modifier changes"
+            },
             "ExpenditureTransferred(address,uint256,address)": {
                 "notice": "Event logged when a new expenditure is transferred"
             },
@@ -6320,7 +6514,7 @@
                 "notice": "Gets the bytes32 representation of the roles for a user in a given domain"
             },
             "hasInheritedUserRole(address,uint256,uint8,uint256,uint256)": {
-                "notice": "Check whether a given user has a given role for the colony, in a child domain. Calls the function of the same name on the colony's authority contract and an internal inheritence validator function"
+                "notice": "Check whether a given user has a given role for the colony, in a child domain. Calls the function of the same name on the colony's authority contract and an internal inheritance validator function"
             },
             "hasUserRole(address,uint256,uint8)": {
                 "notice": "Check whether a given user has a given role for the colony. Calls the function of the same name on the colony's authority contract."
@@ -6344,7 +6538,7 @@
                 "notice": "Lock the colony's token. Can only be called by a network-managed extension."
             },
             "makeArbitraryTransaction(address,bytes)": {
-                "notice": "Execute arbitrary transaction on behalf of the Colony DEPRECATED"
+                "notice": "@deprecatedExecute arbitrary transaction on behalf of the Colony"
             },
             "makeArbitraryTransactions(address[],bytes[],bool)": {
                 "notice": "Execute arbitrary transactions on behalf of the Colony in series"
@@ -6365,7 +6559,7 @@
                 "notice": "Mint `_wad` amount of colony tokens and send to `_guy`. Secured function to authorised members."
             },
             "moveFundsBetweenPots(uint256,uint256,uint256,uint256,uint256,uint256,address)": {
-                "notice": "DEPRECATEDMove a given amount: `_amount` of `_token` funds from funding pot with id `_fromPot` to one with id `_toPot`."
+                "notice": "@deprecatedMove a given amount: `_amount` of `_token` funds from funding pot with id `_fromPot` to one with id `_toPot`."
             },
             "moveFundsBetweenPots(uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,address)": {
                 "notice": "Move a given amount: `_amount` of `_token` funds from funding pot with id `_fromPot` to one with id `_toPot`."
@@ -6410,7 +6604,7 @@
                 "notice": "Update the default global claim delay for expenditures"
             },
             "setExpenditureClaimDelay(uint256,uint256,uint256)": {
-                "notice": "DeprecatedSets the claim delay on an expenditure slot. Can only be called by expenditure owner."
+                "notice": "@deprecatedSets the claim delay on an expenditure slot. Can only be called by expenditure owner."
             },
             "setExpenditureClaimDelays(uint256,uint256[],uint256[])": {
                 "notice": "Sets the claim delays in given expenditure slots. Can only be called by expenditure owner."
@@ -6422,7 +6616,10 @@
                 "notice": "Sets the metadata for an expenditure. Can only be called by Arbitration role."
             },
             "setExpenditurePayout(uint256,uint256,address,uint256)": {
-                "notice": "DeprecatedSet the token payout on an expenditure slot. Can only be called by expenditure owner."
+                "notice": "@deprecatedSet the token payout on an expenditure slot. Can only be called by expenditure owner."
+            },
+            "setExpenditurePayout(uint256,uint256,uint256,uint256,address,uint256)": {
+                "notice": "Set the token payout in a given expenditure slot. Can only be called by an Arbitration user."
             },
             "setExpenditurePayoutModifiers(uint256,uint256[],int256[])": {
                 "notice": "Sets the payout modifiers in given expenditure slots. Can only be called by expenditure owner."
@@ -6431,19 +6628,22 @@
                 "notice": "Set the token payouts in given expenditure slots. Can only be called by expenditure owner."
             },
             "setExpenditureRecipient(uint256,uint256,address)": {
-                "notice": "DeprecatedSets the recipient on an expenditure slot. Can only be called by expenditure owner."
+                "notice": "@deprecatedSets the recipient on an expenditure slot. Can only be called by expenditure owner."
             },
             "setExpenditureRecipients(uint256,uint256[],address[])": {
                 "notice": "Sets the recipients in given expenditure slots. Can only be called by expenditure owner."
             },
             "setExpenditureSkill(uint256,uint256,uint256)": {
-                "notice": "DeprecatedSets the skill on an expenditure slot. Can only be called by expenditure owner."
+                "notice": "@deprecatedSets the skill on an expenditure slot. Can only be called by expenditure owner."
             },
             "setExpenditureSkills(uint256,uint256[],uint256[])": {
                 "notice": "Sets the skill on an expenditure slot. Can only be called by expenditure owner."
             },
             "setExpenditureState(uint256,uint256,uint256,uint256,bool[],bytes32[],bytes32)": {
                 "notice": "Set arbitrary state on an expenditure slot. Can only be called by Arbitration role."
+            },
+            "setExpenditureValues(uint256,uint256[],address[],uint256[],uint256[],uint256[],uint256[],uint256[],int256[],address[],uint256[][],uint256[][])": {
+                "notice": "Set many values of an expenditure simultaneously. Can only be called by expenditure owner."
             },
             "setFundingRole(uint256,uint256,address,uint256,bool)": {
                 "notice": "Set new colony funding role. Can be called by root role or architecture role."
@@ -6515,7 +6715,7 @@
                 "notice": "Updates the expenditure owner. Can only be called by expenditure owner."
             },
             "transferExpenditureViaArbitration(uint256,uint256,uint256,address)": {
-                "notice": "DEPRECATED Updates the expenditure owner. Can only be called by Arbitration role."
+                "notice": "@deprecatedUpdates the expenditure owner. Can only be called by Arbitration role."
             },
             "transferStake(uint256,uint256,address,address,uint256,uint256,address)": {
                 "notice": "Transfer some amount of obligated tokens. Can be called by the arbitration role."
