@@ -96,7 +96,7 @@ export class ColonyToken {
    * @returns A [[TxCreator]]
    */
   mint(amount: BigNumberish) {
-    return this.colony.createTxCreator(
+    return this.colony.createColonyTxCreator(
       this.colony.getInternalColonyClient(),
       'mintTokens',
       [amount],
@@ -275,7 +275,7 @@ export class ColonyToken {
 
   deployAuthority(allowedToTransfer?: string[]) {
     const { colonyNetwork } = this.colony;
-    return colonyNetwork.createTxCreator(
+    return colonyNetwork.createMetaTxCreator(
       colonyNetwork.networkClient,
       'deployTokenAuthority',
       async () => {
@@ -303,13 +303,13 @@ export class ColonyToken {
   }
 
   setAuthority(tokenAuthorityAddress: string) {
-    return this.colony.createTxCreator(this.tokenClient, 'setAuthority', [
+    return this.colony.createColonyTxCreator(this.tokenClient, 'setAuthority', [
       tokenAuthorityAddress,
     ]);
   }
 
   setupColonyAsOwner() {
-    return this.colony.createTxCreator(this.tokenClient, 'setOwner', [
+    return this.colony.createColonyTxCreator(this.tokenClient, 'setOwner', [
       this.colony.address,
     ]);
   }
