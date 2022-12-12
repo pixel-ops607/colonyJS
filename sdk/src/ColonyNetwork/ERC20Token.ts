@@ -1,48 +1,40 @@
+import { ApprovalEventObject } from '@colony/colony-js/extras';
 import {
-  Erc20TokenClient,
-  TokenClientType,
-  TokenLockingClient,
-} from '@colony/colony-js';
-import {
-  ApprovalEventObject,
-  UserTokenDepositedEventObject,
-  UserTokenWithdrawnEventObject,
-} from '@colony/colony-js/extras';
+  ERC20Token as ERC20TokenType,
+  ERC20TokenFactory,
+} from '@colony/colony-js/tokens';
 
 import type { BigNumberish } from 'ethers';
 import { extractEvent } from '../utils';
-import { Colony } from './Colony';
+import { ColonyNetwork } from './ColonyNetwork';
 
 export class ERC20Token {
-  private colony: Colony;
+  protected colonyNetwork: ColonyNetwork;
 
-  private tokenClient: Erc20TokenClient;
-
-  private tokenLockingClient: TokenLockingClient;
+  protected tokenClient: ERC20TokenType;
 
   address: string;
 
   /**
-   * Creates a new instance of a Colony's native Token
-   * @internal
+   * Creates a new instance of an ERC20 Token
    *
-   * @remarks
-   * Do not use this method directly but use [[Colony.getToken]]
+   * @remarks This does not deploy a new token, only connects to an exisiting one
    *
-   * @param colony - A Colony instance
-   * @returns A Colony Token abstaction instance
+   * @param colonyNetwork - A [[ColonyNetwork]] instance
+   * @param token - A token address or a full contract (like on a colony token client)
+   * @returns An ERC20 token abstraction instance
    */
-  constructor(colony: Colony, tokenLockingClient: TokenLockingClient) {
-    const colonyClient = colony.getInternalColonyClient();
-    if (colonyClient.tokenClient.tokenClientType !== TokenClientType.Erc20) {
-      throw new Error(
-        `Requested token is a token deployed with Colony. Please use the ColonyToken class`,
+  constructor(colonyNetwork: ColonyNetwork, token: ERC20TokenType | string) {
+    if (typeof token == 'string') {
+      this.tokenClient = ERC20TokenFactory.connect(
+        token,
+        colonyNetwork.signerOrProvider,
       );
+    } else {
+      this.tokenClient = token;
     }
-    this.address = colonyClient.tokenClient.address;
-    this.colony = colony;
-    this.tokenClient = colonyClient.tokenClient;
-    this.tokenLockingClient = tokenLockingClient;
+    this.address = this.tokenClient.address;
+    this.colonyNetwork = colonyNetwork;
   }
 
   /**
@@ -51,7 +43,7 @@ export class ERC20Token {
    *
    * @returns The internally used TokenClient
    */
-  getInternalTokenClient(): Erc20TokenClient {
+  getInternalTokenClient(): ERC20TokenType {
     return this.tokenClient;
   }
 
@@ -83,7 +75,7 @@ export class ERC20Token {
   }
 
   /**
-   * Approve `amount` of the wallet owners holdings of the Colony's native token.
+   * Approve `amount` of the wallet owners holdings of the specified token
    *
    * In order for the wallet owner to stake tokens, that amount has to be approved and deposited into the Colony first. In the dapp the process is called "Activation" of a certain amount of the Colony's native token. The wallet must hold at least the amount of the token that will be approved.
    *
@@ -93,17 +85,17 @@ export class ERC20Token {
    *
    * // Immediately executing async function
    * (async function() {
-   *   const token = await colony.getToken();
    *   // Approve 100 tokens to be "activated"
-   *   await token.approve(w`100`);
+   *   await colony.token.approve(w`100`).force();
    *   // Deposit the tokens
-   *   await token.deposit(w`100`);
+   *   await colonyNetwork.locking.deposit(token.address, w`100`).force();
    * })();
    * ```
    *
    * @param amount - Amount of the token to be approved
+   * @param spender - Spender to approve the amount for. Defaults to the Colony Network
    *
-   * @returns A tupel of event data and contract receipt
+   * @returns A transaction creator
    *
    * **Event data**
    *
@@ -113,141 +105,15 @@ export class ERC20Token {
    * | `guy` | string | Address of the TokenLocking contract |
    * | `wad` | BigNumber | Amount that was approved |
    */
-  approve(amount: BigNumberish) {
-    return this.colony.colonyNetwork.createTxCreator(
+  approve(amount: BigNumberish, spender?: string) {
+    const approvedSpender = spender || this.colonyNetwork.locking.address;
+    return this.colonyNetwork.createTxCreator(
       this.tokenClient,
       'approve',
-      [this.tokenLockingClient.address, amount],
+      [approvedSpender, amount],
       async (receipt) => ({
         ...extractEvent<ApprovalEventObject>('Approval', receipt),
       }),
-    );
-  }
-
-  /**
-   * Deposit `amount` of the wallet owners holdings of the Colony's native token into the Colony.
-   *
-   * In order for the wallet owner to stake tokens, that amount has to be approved and deposited into the Colony first. In the dapp the process is called "Activation" of a certain amount of the Colony's native token. The wallet must hold at least the amount of the token that will be deposited.
-   *
-   * @example
-   * ```typescript
-   * import { w } from '@colony/sdk';
-   *
-   * // Immediately executing async function
-   * (async function() {
-   *   const token = await colony.getToken();
-   *   // Approve 100 tokens to be "activated"
-   *   await token.approve(w`100`);
-   *   // Deposit the tokens
-   *   await token.deposit(w`100`);
-   * })();
-   * ```
-   *
-   * @param amount - Amount of the token to be deposited
-   *
-   * @returns A tupel of event data and contract receipt
-   *
-   * **Event data**
-   *
-   * | Property | Type | Description |
-   * | :------ | :------ | :------ |
-   * | `token` | string | The address of the Colony's native token |
-   * | `user` | string | The address that deposited the tokens from their wallet |
-   * | `amount` | BigNumber | Amount that was deposited |
-   */
-  async deposit(amount: BigNumberish) {
-    const tx = await this.tokenLockingClient['deposit(address,uint256,bool)'](
-      this.tokenClient.address,
-      amount,
-      false,
-    );
-    const receipt = await tx.wait();
-    const data = {
-      ...extractEvent<UserTokenDepositedEventObject>(
-        'UserTokenDeposited',
-        receipt,
-      ),
-    };
-    return [data, receipt] as [typeof data, typeof receipt];
-  }
-
-  /**
-   * Withdraw `amount` of the wallet owners holdings of the Colony's native token from the Colony.
-   *
-   * Does the opposite of `deposit` and frees the deposited tokens back to the wallet address.
-   *
-   * @example
-   * ```typescript
-   * import { w } from '@colony/sdk';
-   *
-   * // Immediately executing async function
-   * (async function() {
-   *   const token = await colony.getToken();
-   *   // Withdraw 100 tokens that were previously deposited
-   *   await token.withdraw(w`100`);
-   * })();
-   * ```
-   *
-   * @param amount - Amount of the token to be withdrawn
-   *
-   * @returns A tupel of event data and contract receipt
-   *
-   * **Event data**
-   *
-   * | Property | Type | Description |
-   * | :------ | :------ | :------ |
-   * | `token` | string | The address of the Colony's native token |
-   * | `user` | string | The address that withdrew the tokens from their wallet |
-   * | `amount` | BigNumber | Amount that was withdrawn |
-   */
-  async withdraw(amount: BigNumberish) {
-    const tx = await this.tokenLockingClient['withdraw(address,uint256,bool)'](
-      this.tokenClient.address,
-      amount,
-      false,
-    );
-    const receipt = await tx.wait();
-    const data = {
-      ...extractEvent<UserTokenWithdrawnEventObject>(
-        'UserTokenWithdrawn',
-        receipt,
-      ),
-    };
-    return [data, receipt] as [typeof data, typeof receipt];
-  }
-
-  /**
-   * Get the wallet owner's deposited and locked balance of the Colony's native token.
-   *
-   * This method will show the accumulated amount that was deposited using the [[ColonyToken.deposit]] method
-   *
-   * @param user - The wallet address that we want to check the deposited amount of
-   *
-   * @returns The currently deposited balance of the Colony's native token
-   */
-  async getUserDeposit(user: string) {
-    const userLock = await this.tokenLockingClient.getUserLock(
-      this.tokenClient.address,
-      user,
-    );
-    return userLock.balance;
-  }
-
-  /**
-   * Get the wallet owner's approved balance of the Colony's native token for an obliator (i.e. an extension)
-   *
-   * This method will show the accumulated amount that was approved using the [[ColonyToken.approve]] method
-   *
-   * @param user - The wallet address that we want to check the approved amount of
-   * @param obligator - The address that has been approved to obligate the funds.
-   *
-   * @returns The currently approved balance of the Colony's native token for the obligator
-   */
-  async getUserApproval(user: string, obligator: string) {
-    return this.tokenLockingClient.getApproval(
-      user,
-      this.tokenClient.address,
-      obligator,
     );
   }
 }
