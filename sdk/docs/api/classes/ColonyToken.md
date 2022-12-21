@@ -2,7 +2,7 @@
 
 ## Hierarchy
 
-- `ERC20Token`
+- [`ERC20Token`](ERC20Token.md)
 
   ↳ **`ColonyToken`**
 
@@ -27,7 +27,7 @@ This does not deploy a new token, only connects to an exisiting one
 
 #### Overrides
 
-ERC20Token.constructor
+[ERC20Token](ERC20Token.md).[constructor](ERC20Token.md#constructor)
 
 ## Properties
 
@@ -37,7 +37,7 @@ ERC20Token.constructor
 
 #### Inherited from
 
-ERC20Token.address
+[ERC20Token](ERC20Token.md).[address](ERC20Token.md#address)
 
 ## Methods
 
@@ -86,7 +86,7 @@ A transaction creator
 
 #### Inherited from
 
-ERC20Token.approve
+[ERC20Token](ERC20Token.md).[approve](ERC20Token.md#approve)
 
 ___
 
@@ -104,7 +104,7 @@ The token's decimals (e.g. 18)
 
 #### Inherited from
 
-ERC20Token.decimals
+[ERC20Token](ERC20Token.md).[decimals](ERC20Token.md#decimals)
 
 ___
 
@@ -122,7 +122,7 @@ The token's name (e.g. Colony Network Token)
 
 #### Inherited from
 
-ERC20Token.name
+[ERC20Token](ERC20Token.md).[name](ERC20Token.md#name)
 
 ___
 
@@ -220,4 +220,4 @@ The token's symbol (e.g. CLNY)
 
 #### Inherited from
 
-ERC20Token.symbol
+[ERC20Token](ERC20Token.md).[symbol](ERC20Token.md#symbol)
