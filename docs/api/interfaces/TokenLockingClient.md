@@ -2,7 +2,7 @@
 
 ## Hierarchy
 
-- `TokenLocking`
+- [`TokenLocking`](latest.TokenLocking.md)
 
   ↳ **`TokenLockingClient`**
 
@@ -14,7 +14,7 @@
 
 #### Inherited from
 
-TokenLocking.\_deployedPromise
+[TokenLocking](latest.TokenLocking.md).[_deployedPromise](latest.TokenLocking.md#_deployedpromise)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.\_runningEvents
+[TokenLocking](latest.TokenLocking.md).[_runningEvents](latest.TokenLocking.md#_runningevents)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.\_wrappedEmits
+[TokenLocking](latest.TokenLocking.md).[_wrappedEmits](latest.TokenLocking.md#_wrappedemits)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.address
+[TokenLocking](latest.TokenLocking.md).[address](latest.TokenLocking.md#address)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.callStatic
+[TokenLocking](latest.TokenLocking.md).[callStatic](latest.TokenLocking.md#callstatic)
 
 ___
 
@@ -112,7 +112,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.deployTransaction
+[TokenLocking](latest.TokenLocking.md).[deployTransaction](latest.TokenLocking.md#deploytransaction)
 
 ___
 
@@ -156,7 +156,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.estimateGas
+[TokenLocking](latest.TokenLocking.md).[estimateGas](latest.TokenLocking.md#estimategas)
 
 ___
 
@@ -199,7 +199,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.filters
+[TokenLocking](latest.TokenLocking.md).[filters](latest.TokenLocking.md#filters)
 
 ___
 
@@ -243,7 +243,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.functions
+[TokenLocking](latest.TokenLocking.md).[functions](latest.TokenLocking.md#functions)
 
 ___
 
@@ -253,7 +253,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.interface
+[TokenLocking](latest.TokenLocking.md).[interface](latest.TokenLocking.md#interface)
 
 ___
 
@@ -263,7 +263,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.off
+[TokenLocking](latest.TokenLocking.md).[off](latest.TokenLocking.md#off)
 
 ___
 
@@ -273,7 +273,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.on
+[TokenLocking](latest.TokenLocking.md).[on](latest.TokenLocking.md#on)
 
 ___
 
@@ -283,7 +283,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.once
+[TokenLocking](latest.TokenLocking.md).[once](latest.TokenLocking.md#once)
 
 ___
 
@@ -327,7 +327,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.populateTransaction
+[TokenLocking](latest.TokenLocking.md).[populateTransaction](latest.TokenLocking.md#populatetransaction)
 
 ___
 
@@ -337,7 +337,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.provider
+[TokenLocking](latest.TokenLocking.md).[provider](latest.TokenLocking.md#provider)
 
 ___
 
@@ -347,7 +347,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.removeListener
+[TokenLocking](latest.TokenLocking.md).[removeListener](latest.TokenLocking.md#removelistener)
 
 ___
 
@@ -357,7 +357,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.resolvedAddress
+[TokenLocking](latest.TokenLocking.md).[resolvedAddress](latest.TokenLocking.md#resolvedaddress)
 
 ___
 
@@ -367,7 +367,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.signer
+[TokenLocking](latest.TokenLocking.md).[signer](latest.TokenLocking.md#signer)
 
 ## Methods
 
@@ -387,7 +387,7 @@ TokenLocking.signer
 
 #### Inherited from
 
-TokenLocking.\_checkRunningEvents
+[TokenLocking](latest.TokenLocking.md).[_checkRunningEvents](latest.TokenLocking.md#_checkrunningevents)
 
 ___
 
@@ -407,7 +407,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.\_deployed
+[TokenLocking](latest.TokenLocking.md).[_deployed](latest.TokenLocking.md#_deployed)
 
 ___
 
@@ -429,7 +429,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.\_wrapEvent
+[TokenLocking](latest.TokenLocking.md).[_wrapEvent](latest.TokenLocking.md#_wrapevent)
 
 ___
 
@@ -452,7 +452,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.approveStake
+[TokenLocking](latest.TokenLocking.md).[approveStake](latest.TokenLocking.md#approvestake)
 
 ___
 
@@ -472,7 +472,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.attach
+[TokenLocking](latest.TokenLocking.md).[attach](latest.TokenLocking.md#attach)
 
 ___
 
@@ -492,7 +492,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.authority
+[TokenLocking](latest.TokenLocking.md).[authority](latest.TokenLocking.md#authority)
 
 ___
 
@@ -512,7 +512,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.connect
+[TokenLocking](latest.TokenLocking.md).[connect](latest.TokenLocking.md#connect)
 
 ___
 
@@ -535,7 +535,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.deobligateStake
+[TokenLocking](latest.TokenLocking.md).[deobligateStake](latest.TokenLocking.md#deobligatestake)
 
 ___
 
@@ -549,7 +549,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.deployed
+[TokenLocking](latest.TokenLocking.md).[deployed](latest.TokenLocking.md#deployed)
 
 ___
 
@@ -571,7 +571,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.deposit(address,uint256)
+[TokenLocking](latest.TokenLocking.md).[deposit(address,uint256)](latest.TokenLocking.md#deposit(address,uint256))
 
 ___
 
@@ -594,7 +594,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.deposit(address,uint256,bool)
+[TokenLocking](latest.TokenLocking.md).[deposit(address,uint256,bool)](latest.TokenLocking.md#deposit(address,uint256,bool))
 
 ___
 
@@ -617,7 +617,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.depositFor
+[TokenLocking](latest.TokenLocking.md).[depositFor](latest.TokenLocking.md#depositfor)
 
 ___
 
@@ -638,7 +638,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.emit
+[TokenLocking](latest.TokenLocking.md).[emit](latest.TokenLocking.md#emit)
 
 ___
 
@@ -665,7 +665,7 @@ Main function to be called when user wants to execute meta transaction. The actu
 
 #### Inherited from
 
-TokenLocking.executeMetaTransaction
+[TokenLocking](latest.TokenLocking.md).[executeMetaTransaction](latest.TokenLocking.md#executemetatransaction)
 
 ___
 
@@ -685,7 +685,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.fallback
+[TokenLocking](latest.TokenLocking.md).[fallback](latest.TokenLocking.md#fallback)
 
 ___
 
@@ -708,7 +708,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.getApproval
+[TokenLocking](latest.TokenLocking.md).[getApproval](latest.TokenLocking.md#getapproval)
 
 ___
 
@@ -728,7 +728,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.getChainId
+[TokenLocking](latest.TokenLocking.md).[getChainId](latest.TokenLocking.md#getchainid)
 
 ___
 
@@ -748,7 +748,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.getColonyNetwork
+[TokenLocking](latest.TokenLocking.md).[getColonyNetwork](latest.TokenLocking.md#getcolonynetwork)
 
 ___
 
@@ -769,7 +769,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.getMetatransactionNonce
+[TokenLocking](latest.TokenLocking.md).[getMetatransactionNonce](latest.TokenLocking.md#getmetatransactionnonce)
 
 ___
 
@@ -792,7 +792,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.getObligation
+[TokenLocking](latest.TokenLocking.md).[getObligation](latest.TokenLocking.md#getobligation)
 
 ___
 
@@ -813,7 +813,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.getTotalLockCount
+[TokenLocking](latest.TokenLocking.md).[getTotalLockCount](latest.TokenLocking.md#gettotallockcount)
 
 ___
 
@@ -835,7 +835,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.getTotalObligation
+[TokenLocking](latest.TokenLocking.md).[getTotalObligation](latest.TokenLocking.md#gettotalobligation)
 
 ___
 
@@ -857,7 +857,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.getUserLock
+[TokenLocking](latest.TokenLocking.md).[getUserLock](latest.TokenLocking.md#getuserlock)
 
 ___
 
@@ -879,7 +879,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.incrementLockCounterTo
+[TokenLocking](latest.TokenLocking.md).[incrementLockCounterTo](latest.TokenLocking.md#incrementlockcounterto)
 
 ___
 
@@ -899,7 +899,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.listenerCount
+[TokenLocking](latest.TokenLocking.md).[listenerCount](latest.TokenLocking.md#listenercount)
 
 ___
 
@@ -925,7 +925,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.listeners
+[TokenLocking](latest.TokenLocking.md).[listeners](latest.TokenLocking.md#listeners)
 
 ▸ **listeners**(`eventName?`): `Listener`[]
 
@@ -941,7 +941,7 @@ TokenLocking.listeners
 
 #### Inherited from
 
-TokenLocking.listeners
+[TokenLocking](latest.TokenLocking.md).[listeners](latest.TokenLocking.md#listeners)
 
 ___
 
@@ -962,7 +962,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.lockToken
+[TokenLocking](latest.TokenLocking.md).[lockToken](latest.TokenLocking.md#locktoken)
 
 ___
 
@@ -985,7 +985,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.obligateStake
+[TokenLocking](latest.TokenLocking.md).[obligateStake](latest.TokenLocking.md#obligatestake)
 
 ___
 
@@ -1005,7 +1005,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.owner
+[TokenLocking](latest.TokenLocking.md).[owner](latest.TokenLocking.md#owner)
 
 ___
 
@@ -1033,7 +1033,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.queryFilter
+[TokenLocking](latest.TokenLocking.md).[queryFilter](latest.TokenLocking.md#queryfilter)
 
 ___
 
@@ -1059,7 +1059,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.removeAllListeners
+[TokenLocking](latest.TokenLocking.md).[removeAllListeners](latest.TokenLocking.md#removealllisteners)
 
 ▸ **removeAllListeners**(`eventName?`): [`TokenLockingClient`](TokenLockingClient.md)
 
@@ -1075,7 +1075,7 @@ TokenLocking.removeAllListeners
 
 #### Inherited from
 
-TokenLocking.removeAllListeners
+[TokenLocking](latest.TokenLocking.md).[removeAllListeners](latest.TokenLocking.md#removealllisteners)
 
 ___
 
@@ -1097,7 +1097,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.reward
+[TokenLocking](latest.TokenLocking.md).[reward](latest.TokenLocking.md#reward)
 
 ___
 
@@ -1118,7 +1118,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.setAuthority
+[TokenLocking](latest.TokenLocking.md).[setAuthority](latest.TokenLocking.md#setauthority)
 
 ___
 
@@ -1139,7 +1139,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.setColonyNetwork
+[TokenLocking](latest.TokenLocking.md).[setColonyNetwork](latest.TokenLocking.md#setcolonynetwork)
 
 ___
 
@@ -1160,7 +1160,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.setOwner
+[TokenLocking](latest.TokenLocking.md).[setOwner](latest.TokenLocking.md#setowner)
 
 ___
 
@@ -1184,7 +1184,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.transfer
+[TokenLocking](latest.TokenLocking.md).[transfer](latest.TokenLocking.md#transfer)
 
 ___
 
@@ -1208,7 +1208,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.transferStake
+[TokenLocking](latest.TokenLocking.md).[transferStake](latest.TokenLocking.md#transferstake)
 
 ___
 
@@ -1231,7 +1231,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.unlockTokenForUser
+[TokenLocking](latest.TokenLocking.md).[unlockTokenForUser](latest.TokenLocking.md#unlocktokenforuser)
 
 ___
 
@@ -1258,7 +1258,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.verify
+[TokenLocking](latest.TokenLocking.md).[verify](latest.TokenLocking.md#verify)
 
 ___
 
@@ -1280,7 +1280,7 @@ ___
 
 #### Inherited from
 
-TokenLocking.withdraw(address,uint256)
+[TokenLocking](latest.TokenLocking.md).[withdraw(address,uint256)](latest.TokenLocking.md#withdraw(address,uint256))
 
 ___
 
@@ -1303,4 +1303,4 @@ ___
 
 #### Inherited from
 
-TokenLocking.withdraw(address,uint256,bool)
+[TokenLocking](latest.TokenLocking.md).[withdraw(address,uint256,bool)](latest.TokenLocking.md#withdraw(address,uint256,bool))

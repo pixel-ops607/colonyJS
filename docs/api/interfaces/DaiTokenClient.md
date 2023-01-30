@@ -4,7 +4,7 @@ The SAI token. It requires special treatment as it's deprecated
 
 ## Hierarchy
 
-- `TokenSAI`
+- [`TokenSAI`](fixed.TokenSAI.md)
 
   ↳ **`DaiTokenClient`**
 
@@ -16,7 +16,7 @@ The SAI token. It requires special treatment as it's deprecated
 
 #### Inherited from
 
-TokenSAI.\_deployedPromise
+[TokenSAI](fixed.TokenSAI.md).[_deployedPromise](fixed.TokenSAI.md#_deployedpromise)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.\_runningEvents
+[TokenSAI](fixed.TokenSAI.md).[_runningEvents](fixed.TokenSAI.md#_runningevents)
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.\_wrappedEmits
+[TokenSAI](fixed.TokenSAI.md).[_wrappedEmits](fixed.TokenSAI.md#_wrappedemits)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.address
+[TokenSAI](fixed.TokenSAI.md).[address](fixed.TokenSAI.md#address)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.callStatic
+[TokenSAI](fixed.TokenSAI.md).[callStatic](fixed.TokenSAI.md#callstatic)
 
 ___
 
@@ -94,7 +94,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.deployTransaction
+[TokenSAI](fixed.TokenSAI.md).[deployTransaction](fixed.TokenSAI.md#deploytransaction)
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.estimateGas
+[TokenSAI](fixed.TokenSAI.md).[estimateGas](fixed.TokenSAI.md#estimategas)
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.filters
+[TokenSAI](fixed.TokenSAI.md).[filters](fixed.TokenSAI.md#filters)
 
 ___
 
@@ -161,7 +161,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.functions
+[TokenSAI](fixed.TokenSAI.md).[functions](fixed.TokenSAI.md#functions)
 
 ___
 
@@ -171,7 +171,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.interface
+[TokenSAI](fixed.TokenSAI.md).[interface](fixed.TokenSAI.md#interface)
 
 ___
 
@@ -181,7 +181,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.off
+[TokenSAI](fixed.TokenSAI.md).[off](fixed.TokenSAI.md#off)
 
 ___
 
@@ -191,7 +191,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.on
+[TokenSAI](fixed.TokenSAI.md).[on](fixed.TokenSAI.md#on)
 
 ___
 
@@ -201,7 +201,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.once
+[TokenSAI](fixed.TokenSAI.md).[once](fixed.TokenSAI.md#once)
 
 ___
 
@@ -225,7 +225,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.populateTransaction
+[TokenSAI](fixed.TokenSAI.md).[populateTransaction](fixed.TokenSAI.md#populatetransaction)
 
 ___
 
@@ -235,7 +235,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.provider
+[TokenSAI](fixed.TokenSAI.md).[provider](fixed.TokenSAI.md#provider)
 
 ___
 
@@ -245,7 +245,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.removeListener
+[TokenSAI](fixed.TokenSAI.md).[removeListener](fixed.TokenSAI.md#removelistener)
 
 ___
 
@@ -255,7 +255,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.resolvedAddress
+[TokenSAI](fixed.TokenSAI.md).[resolvedAddress](fixed.TokenSAI.md#resolvedaddress)
 
 ___
 
@@ -265,7 +265,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.signer
+[TokenSAI](fixed.TokenSAI.md).[signer](fixed.TokenSAI.md#signer)
 
 ___
 
@@ -291,7 +291,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.\_checkRunningEvents
+[TokenSAI](fixed.TokenSAI.md).[_checkRunningEvents](fixed.TokenSAI.md#_checkrunningevents)
 
 ___
 
@@ -311,7 +311,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.\_deployed
+[TokenSAI](fixed.TokenSAI.md).[_deployed](fixed.TokenSAI.md#_deployed)
 
 ___
 
@@ -333,7 +333,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.\_wrapEvent
+[TokenSAI](fixed.TokenSAI.md).[_wrapEvent](fixed.TokenSAI.md#_wrapevent)
 
 ___
 
@@ -355,7 +355,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.allowance
+[TokenSAI](fixed.TokenSAI.md).[allowance](fixed.TokenSAI.md#allowance)
 
 ___
 
@@ -377,7 +377,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.approve
+[TokenSAI](fixed.TokenSAI.md).[approve](fixed.TokenSAI.md#approve)
 
 ___
 
@@ -397,7 +397,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.attach
+[TokenSAI](fixed.TokenSAI.md).[attach](fixed.TokenSAI.md#attach)
 
 ___
 
@@ -418,7 +418,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.balanceOf
+[TokenSAI](fixed.TokenSAI.md).[balanceOf](fixed.TokenSAI.md#balanceof)
 
 ___
 
@@ -438,7 +438,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.connect
+[TokenSAI](fixed.TokenSAI.md).[connect](fixed.TokenSAI.md#connect)
 
 ___
 
@@ -458,7 +458,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.decimals
+[TokenSAI](fixed.TokenSAI.md).[decimals](fixed.TokenSAI.md#decimals)
 
 ___
 
@@ -472,7 +472,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.deployed
+[TokenSAI](fixed.TokenSAI.md).[deployed](fixed.TokenSAI.md#deployed)
 
 ___
 
@@ -493,7 +493,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.emit
+[TokenSAI](fixed.TokenSAI.md).[emit](fixed.TokenSAI.md#emit)
 
 ___
 
@@ -513,7 +513,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.fallback
+[TokenSAI](fixed.TokenSAI.md).[fallback](fixed.TokenSAI.md#fallback)
 
 ___
 
@@ -545,7 +545,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.listenerCount
+[TokenSAI](fixed.TokenSAI.md).[listenerCount](fixed.TokenSAI.md#listenercount)
 
 ___
 
@@ -571,7 +571,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.listeners
+[TokenSAI](fixed.TokenSAI.md).[listeners](fixed.TokenSAI.md#listeners)
 
 ▸ **listeners**(`eventName?`): `Listener`[]
 
@@ -587,7 +587,7 @@ TokenSAI.listeners
 
 #### Inherited from
 
-TokenSAI.listeners
+[TokenSAI](fixed.TokenSAI.md).[listeners](fixed.TokenSAI.md#listeners)
 
 ___
 
@@ -607,7 +607,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.name
+[TokenSAI](fixed.TokenSAI.md).[name](fixed.TokenSAI.md#name)
 
 ___
 
@@ -635,7 +635,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.queryFilter
+[TokenSAI](fixed.TokenSAI.md).[queryFilter](fixed.TokenSAI.md#queryfilter)
 
 ___
 
@@ -661,7 +661,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.removeAllListeners
+[TokenSAI](fixed.TokenSAI.md).[removeAllListeners](fixed.TokenSAI.md#removealllisteners)
 
 ▸ **removeAllListeners**(`eventName?`): [`DaiTokenClient`](DaiTokenClient.md)
 
@@ -677,7 +677,7 @@ TokenSAI.removeAllListeners
 
 #### Inherited from
 
-TokenSAI.removeAllListeners
+[TokenSAI](fixed.TokenSAI.md).[removeAllListeners](fixed.TokenSAI.md#removealllisteners)
 
 ___
 
@@ -697,7 +697,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.symbol
+[TokenSAI](fixed.TokenSAI.md).[symbol](fixed.TokenSAI.md#symbol)
 
 ___
 
@@ -717,7 +717,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.totalSupply
+[TokenSAI](fixed.TokenSAI.md).[totalSupply](fixed.TokenSAI.md#totalsupply)
 
 ___
 
@@ -739,7 +739,7 @@ ___
 
 #### Inherited from
 
-TokenSAI.transfer
+[TokenSAI](fixed.TokenSAI.md).[transfer](fixed.TokenSAI.md#transfer)
 
 ___
 
@@ -762,4 +762,4 @@ ___
 
 #### Inherited from
 
-TokenSAI.transferFrom
+[TokenSAI](fixed.TokenSAI.md).[transferFrom](fixed.TokenSAI.md#transferfrom)

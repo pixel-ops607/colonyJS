@@ -4,7 +4,7 @@ A standard ERC20 token
 
 ## Hierarchy
 
-- `TokenERC20`
+- [`ERC20Token`](ERC20Token.md)
 
   ↳ **`Erc20TokenClient`**
 
@@ -16,7 +16,7 @@ A standard ERC20 token
 
 #### Inherited from
 
-TokenERC20.\_deployedPromise
+[ERC20Token](ERC20Token.md).[_deployedPromise](ERC20Token.md#_deployedpromise)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.\_runningEvents
+[ERC20Token](ERC20Token.md).[_runningEvents](ERC20Token.md#_runningevents)
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.\_wrappedEmits
+[ERC20Token](ERC20Token.md).[_wrappedEmits](ERC20Token.md#_wrappedemits)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.address
+[ERC20Token](ERC20Token.md).[address](ERC20Token.md#address)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.callStatic
+[ERC20Token](ERC20Token.md).[callStatic](ERC20Token.md#callstatic)
 
 ___
 
@@ -94,7 +94,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.deployTransaction
+[ERC20Token](ERC20Token.md).[deployTransaction](ERC20Token.md#deploytransaction)
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.estimateGas
+[ERC20Token](ERC20Token.md).[estimateGas](ERC20Token.md#estimategas)
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.filters
+[ERC20Token](ERC20Token.md).[filters](ERC20Token.md#filters)
 
 ___
 
@@ -161,7 +161,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.functions
+[ERC20Token](ERC20Token.md).[functions](ERC20Token.md#functions)
 
 ___
 
@@ -171,7 +171,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.interface
+[ERC20Token](ERC20Token.md).[interface](ERC20Token.md#interface)
 
 ___
 
@@ -181,7 +181,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.off
+[ERC20Token](ERC20Token.md).[off](ERC20Token.md#off)
 
 ___
 
@@ -191,7 +191,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.on
+[ERC20Token](ERC20Token.md).[on](ERC20Token.md#on)
 
 ___
 
@@ -201,7 +201,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.once
+[ERC20Token](ERC20Token.md).[once](ERC20Token.md#once)
 
 ___
 
@@ -225,7 +225,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.populateTransaction
+[ERC20Token](ERC20Token.md).[populateTransaction](ERC20Token.md#populatetransaction)
 
 ___
 
@@ -235,7 +235,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.provider
+[ERC20Token](ERC20Token.md).[provider](ERC20Token.md#provider)
 
 ___
 
@@ -245,7 +245,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.removeListener
+[ERC20Token](ERC20Token.md).[removeListener](ERC20Token.md#removelistener)
 
 ___
 
@@ -255,7 +255,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.resolvedAddress
+[ERC20Token](ERC20Token.md).[resolvedAddress](ERC20Token.md#resolvedaddress)
 
 ___
 
@@ -265,7 +265,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.signer
+[ERC20Token](ERC20Token.md).[signer](ERC20Token.md#signer)
 
 ___
 
@@ -291,7 +291,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.\_checkRunningEvents
+[ERC20Token](ERC20Token.md).[_checkRunningEvents](ERC20Token.md#_checkrunningevents)
 
 ___
 
@@ -311,7 +311,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.\_deployed
+[ERC20Token](ERC20Token.md).[_deployed](ERC20Token.md#_deployed)
 
 ___
 
@@ -333,7 +333,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.\_wrapEvent
+[ERC20Token](ERC20Token.md).[_wrapEvent](ERC20Token.md#_wrapevent)
 
 ___
 
@@ -355,7 +355,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.allowance
+[ERC20Token](ERC20Token.md).[allowance](ERC20Token.md#allowance)
 
 ___
 
@@ -377,7 +377,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.approve
+[ERC20Token](ERC20Token.md).[approve](ERC20Token.md#approve)
 
 ___
 
@@ -397,7 +397,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.attach
+[ERC20Token](ERC20Token.md).[attach](ERC20Token.md#attach)
 
 ___
 
@@ -418,7 +418,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.balanceOf
+[ERC20Token](ERC20Token.md).[balanceOf](ERC20Token.md#balanceof)
 
 ___
 
@@ -438,7 +438,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.connect
+[ERC20Token](ERC20Token.md).[connect](ERC20Token.md#connect)
 
 ___
 
@@ -458,7 +458,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.decimals
+[ERC20Token](ERC20Token.md).[decimals](ERC20Token.md#decimals)
 
 ___
 
@@ -472,7 +472,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.deployed
+[ERC20Token](ERC20Token.md).[deployed](ERC20Token.md#deployed)
 
 ___
 
@@ -493,7 +493,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.emit
+[ERC20Token](ERC20Token.md).[emit](ERC20Token.md#emit)
 
 ___
 
@@ -513,7 +513,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.fallback
+[ERC20Token](ERC20Token.md).[fallback](ERC20Token.md#fallback)
 
 ___
 
@@ -545,7 +545,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.listenerCount
+[ERC20Token](ERC20Token.md).[listenerCount](ERC20Token.md#listenercount)
 
 ___
 
@@ -571,7 +571,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.listeners
+[ERC20Token](ERC20Token.md).[listeners](ERC20Token.md#listeners)
 
 ▸ **listeners**(`eventName?`): `Listener`[]
 
@@ -587,7 +587,7 @@ TokenERC20.listeners
 
 #### Inherited from
 
-TokenERC20.listeners
+[ERC20Token](ERC20Token.md).[listeners](ERC20Token.md#listeners)
 
 ___
 
@@ -607,7 +607,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.name
+[ERC20Token](ERC20Token.md).[name](ERC20Token.md#name)
 
 ___
 
@@ -635,7 +635,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.queryFilter
+[ERC20Token](ERC20Token.md).[queryFilter](ERC20Token.md#queryfilter)
 
 ___
 
@@ -661,7 +661,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.removeAllListeners
+[ERC20Token](ERC20Token.md).[removeAllListeners](ERC20Token.md#removealllisteners)
 
 ▸ **removeAllListeners**(`eventName?`): [`Erc20TokenClient`](Erc20TokenClient.md)
 
@@ -677,7 +677,7 @@ TokenERC20.removeAllListeners
 
 #### Inherited from
 
-TokenERC20.removeAllListeners
+[ERC20Token](ERC20Token.md).[removeAllListeners](ERC20Token.md#removealllisteners)
 
 ___
 
@@ -697,7 +697,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.symbol
+[ERC20Token](ERC20Token.md).[symbol](ERC20Token.md#symbol)
 
 ___
 
@@ -717,7 +717,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.totalSupply
+[ERC20Token](ERC20Token.md).[totalSupply](ERC20Token.md#totalsupply)
 
 ___
 
@@ -739,7 +739,7 @@ ___
 
 #### Inherited from
 
-TokenERC20.transfer
+[ERC20Token](ERC20Token.md).[transfer](ERC20Token.md#transfer)
 
 ___
 
@@ -762,4 +762,4 @@ ___
 
 #### Inherited from
 
-TokenERC20.transferFrom
+[ERC20Token](ERC20Token.md).[transferFrom](ERC20Token.md#transferfrom)

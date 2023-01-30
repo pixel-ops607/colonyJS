@@ -4,7 +4,7 @@ A ColonyToken has special abilities that go beyond the capabilities of an ERC20 
 
 ## Hierarchy
 
-- `MetaTxToken`
+- [`ColonyToken`](ColonyToken.md)
 
   ↳ **`ColonyTokenClient`**
 
@@ -16,7 +16,7 @@ A ColonyToken has special abilities that go beyond the capabilities of an ERC20 
 
 #### Inherited from
 
-MetaTxToken.\_deployedPromise
+[ColonyToken](ColonyToken.md).[_deployedPromise](ColonyToken.md#_deployedpromise)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.\_runningEvents
+[ColonyToken](ColonyToken.md).[_runningEvents](ColonyToken.md#_runningevents)
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.\_wrappedEmits
+[ColonyToken](ColonyToken.md).[_wrappedEmits](ColonyToken.md#_wrappedemits)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.address
+[ColonyToken](ColonyToken.md).[address](ColonyToken.md#address)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.callStatic
+[ColonyToken](ColonyToken.md).[callStatic](ColonyToken.md#callstatic)
 
 ___
 
@@ -111,7 +111,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.deployTransaction
+[ColonyToken](ColonyToken.md).[deployTransaction](ColonyToken.md#deploytransaction)
 
 ___
 
@@ -121,7 +121,7 @@ ___
 
 #### Overrides
 
-MetaTxToken.estimateGas
+[ColonyToken](ColonyToken.md).[estimateGas](ColonyToken.md#estimategas)
 
 ___
 
@@ -150,7 +150,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.filters
+[ColonyToken](ColonyToken.md).[filters](ColonyToken.md#filters)
 
 ___
 
@@ -191,7 +191,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.functions
+[ColonyToken](ColonyToken.md).[functions](ColonyToken.md#functions)
 
 ___
 
@@ -201,7 +201,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.interface
+[ColonyToken](ColonyToken.md).[interface](ColonyToken.md#interface)
 
 ___
 
@@ -211,7 +211,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.off
+[ColonyToken](ColonyToken.md).[off](ColonyToken.md#off)
 
 ___
 
@@ -221,7 +221,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.on
+[ColonyToken](ColonyToken.md).[on](ColonyToken.md#on)
 
 ___
 
@@ -231,7 +231,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.once
+[ColonyToken](ColonyToken.md).[once](ColonyToken.md#once)
 
 ___
 
@@ -272,7 +272,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.populateTransaction
+[ColonyToken](ColonyToken.md).[populateTransaction](ColonyToken.md#populatetransaction)
 
 ___
 
@@ -282,7 +282,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.provider
+[ColonyToken](ColonyToken.md).[provider](ColonyToken.md#provider)
 
 ___
 
@@ -292,7 +292,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.removeListener
+[ColonyToken](ColonyToken.md).[removeListener](ColonyToken.md#removelistener)
 
 ___
 
@@ -302,7 +302,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.resolvedAddress
+[ColonyToken](ColonyToken.md).[resolvedAddress](ColonyToken.md#resolvedaddress)
 
 ___
 
@@ -312,7 +312,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.signer
+[ColonyToken](ColonyToken.md).[signer](ColonyToken.md#signer)
 
 ___
 
@@ -338,7 +338,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.DOMAIN\_SEPARATOR
+[ColonyToken](ColonyToken.md).[DOMAIN_SEPARATOR](ColonyToken.md#domain_separator)
 
 ___
 
@@ -358,7 +358,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.PERMIT\_TYPEHASH
+[ColonyToken](ColonyToken.md).[PERMIT_TYPEHASH](ColonyToken.md#permit_typehash)
 
 ___
 
@@ -378,7 +378,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.\_checkRunningEvents
+[ColonyToken](ColonyToken.md).[_checkRunningEvents](ColonyToken.md#_checkrunningevents)
 
 ___
 
@@ -398,7 +398,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.\_deployed
+[ColonyToken](ColonyToken.md).[_deployed](ColonyToken.md#_deployed)
 
 ___
 
@@ -420,7 +420,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.\_wrapEvent
+[ColonyToken](ColonyToken.md).[_wrapEvent](ColonyToken.md#_wrapevent)
 
 ___
 
@@ -442,7 +442,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.allowance
+[ColonyToken](ColonyToken.md).[allowance](ColonyToken.md#allowance)
 
 ___
 
@@ -464,7 +464,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.approve
+[ColonyToken](ColonyToken.md).[approve](ColonyToken.md#approve)
 
 ___
 
@@ -484,7 +484,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.attach
+[ColonyToken](ColonyToken.md).[attach](ColonyToken.md#attach)
 
 ___
 
@@ -504,7 +504,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.authority
+[ColonyToken](ColonyToken.md).[authority](ColonyToken.md#authority)
 
 ___
 
@@ -525,7 +525,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.balanceOf
+[ColonyToken](ColonyToken.md).[balanceOf](ColonyToken.md#balanceof)
 
 ___
 
@@ -547,7 +547,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.burn(address,uint256)
+[ColonyToken](ColonyToken.md).[burn(address,uint256)](ColonyToken.md#burn(address,uint256))
 
 ___
 
@@ -568,7 +568,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.burn(uint256)
+[ColonyToken](ColonyToken.md).[burn(uint256)](ColonyToken.md#burn(uint256))
 
 ___
 
@@ -588,7 +588,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.connect
+[ColonyToken](ColonyToken.md).[connect](ColonyToken.md#connect)
 
 ___
 
@@ -608,7 +608,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.decimals
+[ColonyToken](ColonyToken.md).[decimals](ColonyToken.md#decimals)
 
 ___
 
@@ -648,7 +648,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.deployed
+[ColonyToken](ColonyToken.md).[deployed](ColonyToken.md#deployed)
 
 ___
 
@@ -669,7 +669,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.emit
+[ColonyToken](ColonyToken.md).[emit](ColonyToken.md#emit)
 
 ___
 
@@ -696,7 +696,7 @@ Main function to be called when user wants to execute meta transaction. The actu
 
 #### Inherited from
 
-MetaTxToken.executeMetaTransaction
+[ColonyToken](ColonyToken.md).[executeMetaTransaction](ColonyToken.md#executemetatransaction)
 
 ___
 
@@ -716,7 +716,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.fallback
+[ColonyToken](ColonyToken.md).[fallback](ColonyToken.md#fallback)
 
 ___
 
@@ -736,7 +736,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.getChainId
+[ColonyToken](ColonyToken.md).[getChainId](ColonyToken.md#getchainid)
 
 ___
 
@@ -757,7 +757,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.getMetatransactionNonce
+[ColonyToken](ColonyToken.md).[getMetatransactionNonce](ColonyToken.md#getmetatransactionnonce)
 
 ___
 
@@ -789,7 +789,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.listenerCount
+[ColonyToken](ColonyToken.md).[listenerCount](ColonyToken.md#listenercount)
 
 ___
 
@@ -815,7 +815,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.listeners
+[ColonyToken](ColonyToken.md).[listeners](ColonyToken.md#listeners)
 
 ▸ **listeners**(`eventName?`): `Listener`[]
 
@@ -831,7 +831,7 @@ MetaTxToken.listeners
 
 #### Inherited from
 
-MetaTxToken.listeners
+[ColonyToken](ColonyToken.md).[listeners](ColonyToken.md#listeners)
 
 ___
 
@@ -851,7 +851,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.locked
+[ColonyToken](ColonyToken.md).[locked](ColonyToken.md#locked)
 
 ___
 
@@ -873,7 +873,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.mint(address,uint256)
+[ColonyToken](ColonyToken.md).[mint(address,uint256)](ColonyToken.md#mint(address,uint256))
 
 ___
 
@@ -894,7 +894,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.mint(uint256)
+[ColonyToken](ColonyToken.md).[mint(uint256)](ColonyToken.md#mint(uint256))
 
 ___
 
@@ -914,7 +914,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.name
+[ColonyToken](ColonyToken.md).[name](ColonyToken.md#name)
 
 ___
 
@@ -934,7 +934,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.owner
+[ColonyToken](ColonyToken.md).[owner](ColonyToken.md#owner)
 
 ___
 
@@ -961,7 +961,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.permit
+[ColonyToken](ColonyToken.md).[permit](ColonyToken.md#permit)
 
 ___
 
@@ -989,7 +989,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.queryFilter
+[ColonyToken](ColonyToken.md).[queryFilter](ColonyToken.md#queryfilter)
 
 ___
 
@@ -1015,7 +1015,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.removeAllListeners
+[ColonyToken](ColonyToken.md).[removeAllListeners](ColonyToken.md#removealllisteners)
 
 ▸ **removeAllListeners**(`eventName?`): [`ColonyTokenClient`](ColonyTokenClient.md)
 
@@ -1031,7 +1031,7 @@ MetaTxToken.removeAllListeners
 
 #### Inherited from
 
-MetaTxToken.removeAllListeners
+[ColonyToken](ColonyToken.md).[removeAllListeners](ColonyToken.md#removealllisteners)
 
 ___
 
@@ -1052,7 +1052,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.setAuthority
+[ColonyToken](ColonyToken.md).[setAuthority](ColonyToken.md#setauthority)
 
 ___
 
@@ -1073,7 +1073,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.setOwner
+[ColonyToken](ColonyToken.md).[setOwner](ColonyToken.md#setowner)
 
 ___
 
@@ -1093,7 +1093,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.symbol
+[ColonyToken](ColonyToken.md).[symbol](ColonyToken.md#symbol)
 
 ___
 
@@ -1113,7 +1113,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.totalSupply
+[ColonyToken](ColonyToken.md).[totalSupply](ColonyToken.md#totalsupply)
 
 ___
 
@@ -1135,7 +1135,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.transfer
+[ColonyToken](ColonyToken.md).[transfer](ColonyToken.md#transfer)
 
 ___
 
@@ -1158,7 +1158,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.transferFrom
+[ColonyToken](ColonyToken.md).[transferFrom](ColonyToken.md#transferfrom)
 
 ___
 
@@ -1178,7 +1178,7 @@ ___
 
 #### Inherited from
 
-MetaTxToken.unlock
+[ColonyToken](ColonyToken.md).[unlock](ColonyToken.md#unlock)
 
 ___
 
@@ -1205,4 +1205,4 @@ ___
 
 #### Inherited from
 
-MetaTxToken.verify
+[ColonyToken](ColonyToken.md).[verify](ColonyToken.md#verify)
